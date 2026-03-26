@@ -16,14 +16,7 @@ This project is a real-time human pose and action recognition system built using
 - MediaPipe  
 - NumPy  
 
-##  How it Works
+##  Working
 The system captures live video, detects body landmarks using MediaPipe, calculates joint angles, and classifies actions based on body posture and movement patterns
 
-##  Key Learning
-Computer Vision fundamentals  
-Real-time video processing  
-Pose estimation & action classification  
-Working with MediaPipe APIs  
 
-## 👨‍💻 Author
-Ketan
