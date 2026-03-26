@@ -1,0 +1,10 @@
+21:07:18  INFO      __main__  🚀 Starting Hand Gesture Recognition AI
+21:07:18  INFO      __main__     Mode      : detect
+21:07:18  INFO      __main__     Source    : 0
+21:07:18  INFO      __main__     Confidence: 0.75
+21:07:18  INFO      __main__     Max hands : 2
+21:07:45  INFO      __main__  🚀 Starting Hand Gesture Recognition AI
+21:07:45  INFO      __main__     Mode      : detect
+21:07:45  INFO      __main__     Source    : 0
+21:07:45  INFO      __main__     Confidence: 0.75
+21:07:45  INFO      __main__     Max hands : 2
